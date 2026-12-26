@@ -64,8 +64,8 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | DaVinci Resolve | [Kinoklip](https://github.com/SeniorMatt/kinoklip) |
 | CapCut | [CutVoke](https://github.com/frankShan001/CutVoke) |
 | Flat.io / Noteflight | [Ploq](https://github.com/specialith/ploq-app) |
-| ElevenLabs | [FireVoice](https://github.com/fabwaseem/firevoice) |
-| Wispr Flow | [FireVoice](https://github.com/fabwaseem/firevoice) |
+| ElevenLabs | [AudioSmith](https://actnow.dev/audiosmith), [FireVoice](https://github.com/fabwaseem/firevoice) |
+| Wispr Flow | [FireVoice](https://github.com/fabwaseem/firevoice), [VoxtMini](https://actnow.dev/voxtmini) |
 | SoundSource | [Fader](https://github.com/pantafive/fader) |
 
 ## Productivity
