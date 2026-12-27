@@ -89,6 +89,9 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | ChatGPT | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 | Claude Cowork | [Orkas](https://github.com/Orkas-AI/Orkas), [OmegaStar](https://github.com/itsfutsy/OmegaStar) |
 | CleanMyMac | [Cublet](https://github.com/Undertone0809/Cublet) |
+| TreeSize | [SpaceScan](https://protagonistlabs.app/spacescan/) |
+| Revo Uninstaller | [Uproot](https://protagonistlabs.app/uproot/) |
+| EaseUS Partition Master | [Disk Labs](https://protagonistlabs.app/disklabs/) (partial — shrink, move, clone and back up partitions on Windows) |
 
 ## Developer Tools
 
@@ -145,7 +148,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | DocuSign | [Documenso](https://github.com/documenso/documenso) |
 | Zendesk | [FreeScout](https://github.com/freescout-helpdesk/freescout) |
 | Slack | [Alook](https://alook.ai), [Mattermost](https://github.com/mattermost/mattermost), [Zulip](https://zulip.com/) |
-| Outlook | [MailCraft](https://mailcraft.work), [Thunderbird](https://www.thunderbird.net/) |
+| Outlook | [Mail Labs](https://protagonistlabs.app/maillabs/) (partial — IMAP/POP3 mail, contacts and calendar; no Exchange, Outlook.com or Microsoft 365 accounts yet), [MailCraft](https://mailcraft.work), [Thunderbird](https://www.thunderbird.net/) |
 | Square Point of Sale / Loyverse POS | [Open POS](https://github.com/onepiece92/openPOS) |
 
 ## Analytics
