@@ -113,7 +113,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Postman / Insomnia | [Bruno](https://github.com/usebruno/bruno), [Hoppscotch](https://hoppscotch.com/), [HTTPie](https://httpie.io/), [Yaak](https://yaak.app/) |
 | ReadyAPI / SoapUI Pro | [FlexiBerry](https://flexiberry.dev/), [SoapUI](https://www.soapui.org/), [Karate](https://github.com/karatelabs/karate) |
 | Katalon Studio | [FlexiBerry](https://flexiberry.dev/), [Karate](https://github.com/karatelabs/karate), [REST Assured](https://rest-assured.io/) |
-| BlazeMeter / LoadNinja | [k6](https://github.com/grafana/k6), [Locust](https://github.com/locustio/locust), [Apache JMeter](https://jmeter.apache.org/) |
+| BlazeMeter / LoadNinja | [k6](https://github.com/grafana/k6), [Locust](https://github.com/locustio/locust), [Apache JMeter](https://jmeter.apache.org/), [MiniPerf](https://github.com/MaxoPerf/miniperf) |
 | Stoplight | [Mockoon](https://mockoon.com/), [Prism](https://github.com/stoplightio/prism) |
 | PactFlow | [Pact](https://pact.io/) |
 | BrowserStack / Sauce Labs | [Playwright](https://playwright.dev/), [Selenium](https://www.selenium.dev/) |
