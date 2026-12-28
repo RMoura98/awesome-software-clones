@@ -90,6 +90,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Claude Cowork | [Orkas](https://github.com/Orkas-AI/Orkas), [OmegaStar](https://github.com/itsfutsy/OmegaStar) |
 | CleanMyMac | [Cublet](https://github.com/Undertone0809/Cublet) |
 | TreeSize | [SpaceScan](https://protagonistlabs.app/spacescan/) |
+| WinRAR | [Archive Labs](https://protagonistlabs.app/archivelabs/) (partial — opens RAR, makes 7z, ZIP and TAR on Windows; creating RAR needs WinRAR installed) |
 | Revo Uninstaller | [Uproot](https://protagonistlabs.app/uproot/) |
 | EaseUS Partition Master | [Disk Labs](https://protagonistlabs.app/disklabs/) (partial — shrink, move, clone and back up partitions on Windows) |
 
