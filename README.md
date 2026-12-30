@@ -86,7 +86,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Trello | [Planka](https://github.com/plankanban/planka), [Focalboard](https://www.focalboard.com/) |
 | Toby | [Stackboard](https://github.com/swole/stackboard) |
 | Jira / Linear | [Plane](https://plane.so/), [Windshift](https://windshift.sh/) |
-| ChatGPT | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
+| ChatGPT | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD), [OpenClaw Easy](https://github.com/openclaw-easy/openclaw-easy-desktop) |
 | Claude Cowork | [Orkas](https://github.com/Orkas-AI/Orkas), [OmegaStar](https://github.com/itsfutsy/OmegaStar) |
 | CleanMyMac | [Cublet](https://github.com/Undertone0809/Cublet) |
 | TreeSize | [SpaceScan](https://protagonistlabs.app/spacescan/) |
