@@ -138,7 +138,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Mailchimp | [listmonk](https://github.com/knadh/listmonk) |
 | Intercom | [Chatwoot](https://github.com/chatwoot/chatwoot) |
 | Mixpanel | [PostHog](https://github.com/PostHog/posthog) |
-| Buffer / Hootsuite | [Zilfu](https://github.com/zilfu/app) |
+| Buffer / Hootsuite | [open-buffer](https://github.com/Zumpo/open-buffer), [Zilfu](https://github.com/zilfu/app) |
 
 ## Business & CRM
 
